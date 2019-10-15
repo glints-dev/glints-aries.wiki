@@ -4,6 +4,6 @@
 We use [Jest](https://jestjs.io) as our test runner.
 
 ## How to run tests
-Generally speaking, if you you made changes to your code/tests, you will have to feed `Jest` the `-u` option. 
+`yarn test` or `yarn test:update`
 
-So, instead of running `yarn test`, you will have to run `yarn test:update`
+Todo: add documentation on when to use which.
