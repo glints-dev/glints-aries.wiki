@@ -1,3 +1,10 @@
-# Welcome to Glints Aries.
+# Contribution Guide
 
-Here is how you can contribute!
+## Rules
+1. All components should have good test coverage.
+
+## Running Tests
+Run tests locally before pushing code up. 
+We are in the midst of implementing continuous integration and deployment into this project.
+
+[For more information on testing](/tests)
