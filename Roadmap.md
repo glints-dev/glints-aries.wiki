@@ -15,7 +15,7 @@ Here are our top priorities:
 
 2. **More intuitive APIs**. Components should be designed with APIs that are intuitive to the developer. The key principles to abide by are _composability_ (can be assembled in various combinations), _flexibility_ (able to serve a range of common use-cases) and _customizability_ (can be adapted to suit specific use-cases). It is also good to refer to components by well known libraries such as Material-UI or Ant Design and replicate their APIs if they are suitable.
 
-3. **Better styling customization**. Currently, it is difficult to customize the styling of our components without using `styled-components`. To solve this, we plan on passing a `classes` object to each component to enable developers to easily customize styling (this is similar to the [Material-UI approach](https://material-ui.com/customization/components/#overriding-styles-with-classes))
+3. **Better styling customization**. Currently, it is difficult to customize the styling of our components without using `styled-components`. To solve this, we plan on passing a `classes` object to each component to enable developers to easily customize styling (this is similar to the [Material-UI approach](https://material-ui.com/customization/components/#overriding-styles-with-classes)).
 
 4. **Better documentation**. This falls into two broad categories:
 
@@ -34,5 +34,7 @@ Here are our top priorities:
 
 5. **100% Test Coverage**. New components should have unit test written by default and tests for existing components will be added incrementally. 
 
-6. **Others**. Anything that impacts developers or contributors that does not fall into the above categories.
+6. **Accessibility**. Similar to our approach to achieving 100% test coverage - new components should have accessibility built in by default and existing components will be made accessible incrementally. The 3 measures of accessibility we will use are Focus indicator, Contrast ratio and WAI-ARIA compliance as mentioned in [this article](https://darekkay.com/blog/accessible-ui-frameworks/).
+
+7. **Others**. Anything that impacts developers or contributors that does not fall into the above categories.
     * Automatic version bumping using `mversion` 
