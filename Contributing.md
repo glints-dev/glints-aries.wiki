@@ -12,7 +12,7 @@
    - add appropriate label(s)
    - reference any relevant issues or PRs by pasting the links in the comments
    - resolve any merge conflicts before submitting the PR
-5. Once the PR is approved, the reviewer will merge the PR and publish a new version of the library
+5. Once the PR is approved, the reviewer will merge the PR and [publish](#How-to-Publish-a-New-Version) a new version of the library
 
 ### Branch Naming
 
@@ -21,7 +21,7 @@
 - Writing tests: `test/component-name`
 - Documentation: `doc/documentation-name`
 
-## Rules
+## Guidelines
 
 ### 1. All components should have good test coverage.
 
@@ -35,7 +35,11 @@ Example:
 
 [Demo](http://aries.glints.design/?path=/story/general--button)
 
-### 3. Run `prettier` to format your code changes.
+### 3. Run Tests
+
+`yarn test` to run tests locally. We are in the midst of implementing continuous integration and deployment into this project.
+
+### 4. Run `prettier` to format your code changes.
 
 #### Run `prettier` automatically on save
 
@@ -49,14 +53,19 @@ Run this command to format all subdirectories and files in a directory:
 yarn prettier --write "*src/directoryName/**/*.{tsx,ts}"
 ```
 
-### 4. Fix all `typescript` or `eslint` errors/warnings before submitting a PR.
-
-## Running Tests
-
-Run tests locally before pushing code up.
-We are in the midst of implementing continuous integration and deployment into this project.
+### 5. Fix all `typescript` or `eslint` errors/warnings before submitting a PR.
 
 [For more information on testing](https://github.com/glints-dev/glints-aries/wiki/Testing)
+
+## How to Publish a New Version
+
+1. Edit the version number in `package.json`
+2. Commit and push your changes 
+    - Leave a commit message e.g. "Bump to v4.0.0-beta.1"
+    - Read more about versioning on [semver.org](https://semver.org/)
+3. npm publish 
+    - If you don't have permissions, create a [npm account](https://www.npmjs.com/) and ask [@yjwong](https://github.com/yjwong) to grant you permissions
+4. Update [release notes](https://github.com/glints-dev/glints-aries/releases)
 
 ## FAQ
 
@@ -70,6 +79,8 @@ For glints engineers, you can run this command on your review apps.
 
 ### How to add an icon
 
-- Add your icon to the [IconLibrary](https://github.com/glints-dev/glints-aries/blob/v4/src/Utils/IconLibrary.tsx) file
-  - Remove all unnecessary html attributes from the `<path>` (e.g. `id`)
-- Follow the [How to Contribute](#How-to-Contribute) section
+1. Add your icon to the [IconLibrary](https://github.com/glints-dev/glints-aries/blob/v4/src/Utils/Icon/IconLibrary.tsx) file
+    - Remove all unnecessary html attributes from the `<path>` (e.g. `id`)
+2. Run `yarn storybook` to check that the icon appears as expected locally
+    - It runs `build:icon` which creates the icon file using the script in [generateIcons.ts](https://github.com/glints-dev/glints-aries/blob/v4/src/Utils/Icon/generateIcons.ts)
+3. Follow the [How to Contribute](#How-to-Contribute) section
