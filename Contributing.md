@@ -64,7 +64,7 @@ yarn prettier --write "*src/directoryName/**/*.{tsx,ts}"
 2. Bump a version via `npm version [patch | minor | major]`
     - Read more about versioning on [semver.org](https://semver.org/)
 3. Waiting for automatic validation
-    - check if npm is logged in > build pacakge > pass linting > pass testing > publish
+    - check if npm is logged in > build pacakges > pass linting > pass testing > publish
 4. Update [release notes](https://github.com/glints-dev/glints-aries/releases)
 
 ## FAQ
