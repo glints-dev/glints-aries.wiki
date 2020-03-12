@@ -59,12 +59,12 @@ yarn prettier --write "*src/directoryName/**/*.{tsx,ts}"
 
 ## How to Publish a New Version
 
-1. Edit the version number in `package.json`
-2. Commit and push your changes 
-    - Leave a commit message e.g. "Bump to v4.0.0-beta.1"
+1. Make sure you have permission 
+    - If you don't have permissions, create a [npm account](https://www.npmjs.com/) and ask [@yjwong]
+2. Bump a version via `npm version [patch | minor | major]`
     - Read more about versioning on [semver.org](https://semver.org/)
-3. npm publish 
-    - If you don't have permissions, create a [npm account](https://www.npmjs.com/) and ask [@yjwong](https://github.com/yjwong) to grant you permissions
+3. Waiting for automatic validation
+    - check if npm is logged in > build pacakge > pass linting > pass testing > publish
 4. Update [release notes](https://github.com/glints-dev/glints-aries/releases)
 
 ## FAQ
