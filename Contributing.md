@@ -59,22 +59,10 @@ yarn prettier --write "*src/directoryName/**/*.{tsx,ts}"
 
 ## How to Publish a New Version
 
-1. Make sure you have permission 
-    - If you don't have permissions, create a [npm account](https://www.npmjs.com/) and ask [@yjwong]
-2. Bump a version via `npm version [patch | minor | major]`
-    - Read more about versioning on [semver.org](https://semver.org/)
-3. Waiting for automatic validation & publish
-    1. check if branch is v4
-    2. pull the latest commit
-    3. check if npm is logged in
-    4. commit version change & add git tag
-    5. push the git commit and tag
-    6. build packages
-    7. check linting
-    8. check testing
-    9. publish
-4. Update [release notes](https://github.com/glints-dev/glints-aries/releases)
-    - Please note that don't publish release notes before the packages is published, it will cause the git tag conflict.
+1. Check all of the workflows of the latest merged PR are passed
+2. Review the release note which created by the release drafter
+3. Click the "Publish release" button below the editing release note to trigger `Publish` workflow
+4. Ensure the `Publish` workflow is done
 
 ## FAQ
 
