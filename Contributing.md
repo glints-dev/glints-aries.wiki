@@ -70,7 +70,7 @@ yarn prettier --write "*src/directoryName/**/*.{tsx,ts}"
 ### How to upgrade to the latest version of `glints-aries`
 
 ```bash
-yarn upgrade glints-aries
+yarn upgrade glints-aries@version
 ```
 
 For glints engineers, you can run this command on your review apps.
